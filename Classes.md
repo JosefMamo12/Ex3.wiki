@@ -107,7 +107,7 @@ Main class to draw the graph by using pygame.
 
 ` path_builder(node_lst: list) -> str: ` -> Build the pretty path
 
-` text_boxes(screen, text: str, font_size, pos, color=None, width=None, height=None): ` -> Build generic text boxes.
+` text_boxes(screen, text: str, font_size, pos, color=None, width=None, height=None): ` -> Draw generic text boxes.
 
 ` is_valid_input(final) ` -> Check if the input is valid
 
