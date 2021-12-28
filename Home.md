@@ -2,6 +2,5 @@
    
 ## Table of Contest
 * Classes
-* Compare
-* Tests
+* [Compare](https://github.com/JosefMamo12/Ex3/wiki/Compare)
 * Photos
