@@ -53,7 +53,7 @@ Timed Out > 10min
 List of node [1,100,749,252]
 | Environment | 1K nodes | 10k Nodes | 100k Nodes |1m Nodes|
 | --- | --- | --- | --- | --- |
-| Java |415ms | 2sec 504ms | 45sec 542ms | Timed Out | 
+| Java |415ms | 2sec 504ms | 45sec 542ms | Java Heap Space | 
 |Python| 484ms |4sec 701ms| 1min 6sec | Timed Out |
 
 ### Shortest Path
