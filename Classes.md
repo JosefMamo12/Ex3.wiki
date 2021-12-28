@@ -98,3 +98,17 @@ Main graph which implements GraphAlgoInterface where we implement all algorithms
 
 ` valid_list(self, node_lst) -> bool: ` -> Check the input of the list in TSP algo
 
+
+***
+## GraphDraw
+Main class to draw the graph by using pygame.
+` init(g: GraphAlgo): ` -> Intialize the graph from out source function
+` path_builder(node_lst: list) -> str: ` -> Build the pretty path
+` text_boxes(screen, text: str, font_size, pos, color=None, width=None, height=None): ` -> Build generic text boxes.
+` is_valid_input(final) ` -> Check if the input is valid
+` run_gui(self): ` Run the main loop of this graph drawer 
+` draw_graph(self, window, width, height, back_ground_image=None) -> None: ` -> the main graph drawer
+` resize(self, width, height): ` -> Framing the graph.
+` graph_range(self) -> Range2D ` -> For resize the graph by iterating all nodes positinos.
+`  draw_edge(self, window, src: NodeData, dest: NodeData): ` Draw an edge between two node.
+` draw_node(self, window, node: NodeData): ` Draw node relative to his geographical location.
