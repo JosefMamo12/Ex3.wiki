@@ -3,4 +3,4 @@
 ## Table of Contest
 * [Classes](https://github.com/JosefMamo12/Ex3/wiki/Classes)
 * [Compare](https://github.com/JosefMamo12/Ex3/wiki/Compare)
-* Photos
+* [ScreenShots](https://github.com/JosefMamo12/Ex3/wiki/Photos)
