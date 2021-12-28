@@ -1,4 +1,3 @@
-# Comparison # 
 This wiki page is about comparison between java environment to python environment performance.
 
 ***
