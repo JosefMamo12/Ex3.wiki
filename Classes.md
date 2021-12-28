@@ -26,7 +26,7 @@ Simple class to define a node in the graph object
 
 
 ## DiGraph
-Main class of the graph object which implement the GraphInterface interface
+Main class of the directed weighted graph object which implement the GraphInterface interface 
 ### Methods
 `all_in_edges_of_node(self, id1: int) -> dict:` -> Return a dictionary of all edges that in to specific node
 
@@ -58,4 +58,43 @@ Main class of the graph object which implement the GraphInterface interface
 
 
 ***
+## GraphAlgo
+Main graph which implements GraphAlgoInterface where we implement all algorithms that we can use on the graph. 
+
+` clean(g: DiGraph) -> None ` -> Reset all node feature except key
+
+`  dfs(g: DiGraph, starting_node: NodeData): ` ->  greedy algorithm which find if from source node if his connected to all others node in the graph
+
+` check_graph_connectivity(g: DiGraph) -> bool: ` -> Function which iterate over all nodes and see the node tags
+ 
+` reset(self): ` ->  Reset the graph when need to load a new graph.
+
+` graph_transposer(self) -> DiGraph: ` -> Opposite the direction of the edges.
+
+` dijkstra(self, start, end=None): ` ->  Finds shortest paths from the source to all other nodes in the
+        graph, producing a shortest-path tree.
+
+` connected(self) -> bool: ` -> Return if graph is strongly connected 
+
+` get_graph(self) -> GraphInterface: ` -> Return the specific graph which the algorithm  work on
+
+` centerPoint(self) -> (int, float): `-> Return the center node of the graph and the maximal distance from this node all other nodes.
+
+` TSP(self, node_lst: List[int]) -> (List[int], float): ` -> Finds the shortest path that visits all the nodes in the list
+
+` load_from_json(self, file_name: str) -> bool: ` -> Loading json file and convert it to graph object
+
+` save_to_json(self, file_name: str) -> bool: ` ->  Convert graph object to json file
+
+` shortest_path(self, id1: int, id2: int) -> (float, list):` Return the shortest distance between two node and path.
+
+` plot_graph(self) -> None: ` Graphics of the graph and some interactive actions ` 
+
+` find_the_rightest_node(self, node_lst): ` -> Function to TSP finding the rightest node pos_x value
+
+` find_the_leftest_node(self, node_lst): ` -> Function to TSP finding the leftest node pos_x value
+
+` search_for_closest_node(self, src, temp_list): ` Find the closest node from src to given node in a list(temp_list)
+
+` valid_list(self, node_lst) -> bool: ` -> Check the input of the list in TSP algo
 
